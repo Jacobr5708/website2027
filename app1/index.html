@@ -1,0 +1,36 @@
+<!doctype html>
+
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="light dark">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@picocss/pico@2/css/pico.min.css"
+>
+    <title>Hello world!</title>
+  </head>
+  <body>
+    <script src="script.js"></script>
+    <main class="container">
+        <header>Enter a number 0-9, Then +|-|*|/, Lastly enter one last number</header>
+      <label id="Output">Number entered: </label>
+      
+      <div id="rows">
+      <div><button class="outline">1</button> <button class="outline">2</button> <button class="outline">3</button></div>
+      <div><button class="outline">4</button> <button class="outline">5</button> <button class="outline">6</button></div>
+      <div><button class="outline">7</button> <button class="outline">8</button> <button class="outline">9</button></div>
+      <div><button class="outline">0</button> <button class="outline">Enter</button> 
+      </div>
+      <button id="switchNum" class="outline">+/-</button>
+      </div>
+      <label style="visibility: hidden;" id="helpText">Pick your operator below</label>
+      <div style="visibility: hidden;" id="operators"> <button class="outline">+</button> <button class="outline">-</button> <button class="outline">*</button> <button class="outline">/</button> <button class="outline">^</button> <button class="outline">√</button></div>
+      
+      <div id="divOperators" style="visibility: hidden;">
+      <div> <button class="outline">+</button> <button class="outline">-</button> <button class="outline">*</button> <button class="outline">/</button> <button class="outline">^</button> <button class="outline">√</button></div>
+      <div> <button class="outline">%</button> <button class="outline">|</button> <button class="outline">Sin</button> <button class="outline">Cos</button> <button class="outline">Tan</button> <button class="outline">ln</button></div>
+      <div> <button class="outline">aSin</button> <button class="outline">aCos</button> <button class="outline">aTan</button> <button class="outline">e^</button> <button class="outline">∛</button> <button class="outline">hypot</button></div>
+      </div>
+      </main>
+  </body>
+</html>
